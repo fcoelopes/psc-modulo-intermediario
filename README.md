@@ -30,7 +30,7 @@ Ao final, você deverá conseguir acessar a instância via SSH.
 ## Estrutura do repositório
 
 ```text
-aws-vpc-ec2-lab/
+atividade-intermediario/
 ├── README.md
 └── evidencias/
     ├── 00-arquitetura-projeto.png
@@ -293,7 +293,7 @@ A instância EC2 representa um servidor virtual executado na infraestrutura da A
 
 Após a criação da instância, foi realizado o acesso remoto via SSH utilizando a chave privada `.pem` associada à instância. Para isso foi necessário realizar as seguintes etapas no PowerShell:
 
-- 1 Mover a chave `.pem` que foi criada e baixada na pasta `Downloads` para a pasta `.\ssh`:
+- 1 Mover a chave `.pem` que foi gerada durante a criação da instância e que foi baixada na pasta `Downloads` para a pasta `.\ssh`:
 
 ```PowerShell
 # acessar a pasta de Downloads
